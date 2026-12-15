@@ -1,0 +1,25 @@
+{
+    "name": "shopee",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "app": "cd mobile && npx expo start",
+        "api": "cd api/ProjectFAPI && dotnet run",
+        "dev": "concurrently -n API,APP -c green,blue \"npm:api\" \"npm:app\""
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/s1m1ng7on/Shopee.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/s1m1ng7on/Shopee/issues"
+    },
+    "homepage": "https://github.com/s1m1ng7on/Shopee#readme",
+    "devDependencies": {
+        "concurrently": "^10.1.0"
+    }
+}
