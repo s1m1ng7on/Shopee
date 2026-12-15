@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ProjectFAPI/Shopee.API.csproj" />
+  <Project Path="Shopee.Data/Shopee.Data.csproj" />
+  <Project Path="Shopee.Services/Shopee.Services.csproj" Id="73db6bcc-0e50-4167-b42b-ba089331db7c" />
+</Solution>
