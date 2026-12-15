@@ -10,7 +10,7 @@ Shopee is a mobile app with an ASP.NET Core Web API backend.
 ## Project Structure
 
 ```text
-my-project/
+shopee/
 ├── api/
 │   ├── ProjectFAPI/       # Web API (startup project)
 │   ├── Shopee.Data/       # Data layer
@@ -40,7 +40,9 @@ npm install
 
 In the mobile app, create a `.env.local` file in the `mobile/` folder and set `EXPO_PUBLIC_API_URL` to your computer's local IP and port `5180`, not `localhost`:
 
+```text
 EXPO_PUBLIC_API_URL=http://192.168.1.x:5180
+```
 
 The phone and the computer must be on the same Wi-Fi network.
 
